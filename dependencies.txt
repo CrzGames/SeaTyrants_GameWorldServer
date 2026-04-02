@@ -1,0 +1,3 @@
+# Format: library=repository:tag ou library=repository:commit_sha
+
+Crzgames_RCNET=https://github.com/CrzGames/Crzgames_RCNET.git:b0cf360017a60ef49ae724fbebf85ed86512fa49
